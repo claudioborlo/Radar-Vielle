@@ -2019,26 +2019,26 @@
     "date": "2026-12-18",
     "perf_pct": 5.07,
     "prices": {
-      "Thales": 264.70,
-      "Dassault Aviation": 348.40,
+      "Thales": 264.7,
+      "Dassault Aviation": 348.4,
       "Valeo": 10.925,
-      "Safran": 309.50,
-      "Capgemini": 123.20,
+      "Safran": 309.5,
+      "Capgemini": 123.2,
       "STMicroelectronics": 42.845,
-      "Drone Volt": 0.140,
-      "Parrot": 8.270
+      "Drone Volt": 0.14,
+      "Parrot": 8.27
     }
   },
   {
     "date": "2026-12-19",
     "perf_pct": 7.08,
     "prices": {
-      "Thales": 268.70,
-      "Dassault Aviation": 351.60,
+      "Thales": 268.7,
+      "Dassault Aviation": 351.6,
       "Valeo": 11.23,
-      "Safran": 313.20,
-      "Capgemini": 127.90,
-      "STMicroelectronics": 43.40,
+      "Safran": 313.2,
+      "Capgemini": 127.9,
+      "STMicroelectronics": 43.4,
       "Drone Volt": 0.1338,
       "Parrot": 8.54
     }
@@ -2047,12 +2047,26 @@
     "date": "2026-12-20",
     "perf_pct": 7.08,
     "prices": {
-      "Thales": 268.70,
-      "Dassault Aviation": 351.60,
+      "Thales": 268.7,
+      "Dassault Aviation": 351.6,
       "Valeo": 11.23,
-      "Safran": 313.20,
-      "Capgemini": 127.90,
-      "STMicroelectronics": 43.40,
+      "Safran": 313.2,
+      "Capgemini": 127.9,
+      "STMicroelectronics": 43.4,
+      "Drone Volt": 0.1338,
+      "Parrot": 8.54
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "perf_pct": 7.08,
+    "prices": {
+      "Thales": 268.7,
+      "Dassault Aviation": 351.6,
+      "Valeo": 11.23,
+      "Safran": 313.2,
+      "Capgemini": 127.9,
+      "STMicroelectronics": 43.4,
       "Drone Volt": 0.1338,
       "Parrot": 8.54
     }
