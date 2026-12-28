@@ -4618,5 +4618,35 @@
       "btc_usd": 49180.75,
       "eth_usd": 1577.38
     }
+  },
+  {
+    "date": "2026-12-28",
+    "bourse": {
+      "triggered": false,
+      "max_move_pct": 0.71
+    },
+    "techia": {
+      "triggered": false
+    },
+    "drone": {
+      "triggered": false
+    },
+    "climat": {
+      "triggered": true
+    },
+    "matieres": {
+      "triggered": false,
+      "or_usd": 3612.45,
+      "cuivre_usd": 5.43
+    },
+    "immobilier": {
+      "triggered": false,
+      "prix_m2_eur": 9550
+    },
+    "crypto": {
+      "triggered": false,
+      "btc_usd": 48269,
+      "eth_usd": 1555.65
+    }
   }
 ]
