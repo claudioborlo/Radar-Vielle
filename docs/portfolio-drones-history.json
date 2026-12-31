@@ -1894,5 +1894,17 @@
       "Leonardo": 62.8,
       "Tonner Drones": 0.0196
     }
+  },
+  {
+    "date": "2026-12-31",
+    "perf_pct": -19.24,
+    "prices": {
+      "Embention": 26.6,
+      "Rheinmetall": 861.8,
+      "Parrot": 9.66,
+      "Drone Volt": 0.1525,
+      "Leonardo": 62.47,
+      "Tonner Drones": 0.0199
+    }
   }
 ]
