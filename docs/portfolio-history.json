@@ -2210,5 +2210,19 @@
       "Drone Volt": 0.1525,
       "Parrot": 9.66
     }
+  },
+  {
+    "date": "2027-01-01",
+    "perf_pct": 12.88,
+    "prices": {
+      "Thales": 288.7,
+      "Dassault Aviation": 373.8,
+      "Valeo": 12.055,
+      "Safran": 328.7,
+      "Capgemini": 131.25,
+      "STMicroelectronics": 41.815,
+      "Drone Volt": 0.155,
+      "Parrot": 9.26
+    }
   }
 ]
